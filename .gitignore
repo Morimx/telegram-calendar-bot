@@ -1,0 +1,11 @@
+.env
+.venv/
+data/
+secrets/
+backups/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tgz
+*.log
+docs/MI_INSTALACION.md
